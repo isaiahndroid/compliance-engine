@@ -1,0 +1,9 @@
+{
+  "code": "COPPA",
+  "description": "Consent required for children in US",
+  "conditions": {
+    "region": "US",
+    "maxAge": 13
+  },
+  "action": "CONSENT_REQUIRED"
+}
